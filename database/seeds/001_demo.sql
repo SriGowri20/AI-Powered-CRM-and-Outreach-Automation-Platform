@@ -39,7 +39,8 @@ INSERT INTO sources (id, name, base_url, is_enabled, permitted_use_note, status)
     ('shine', 'Shine Freshers', 'https://www.shine.com', false, 'Public directory pending review', 'healthy'),
     ('hackathons', 'Devpost & Unstop', 'https://unstop.com', true, 'Student hackathon competitions', 'healthy'),
     ('college_tpo', 'TPO Public Directories', 'https://colleges.example.edu', true, 'Official college placement contacts', 'healthy'),
-    ('startups', 'YCombinator Workatastartup', 'https://workatastartup.com', true, 'Early stage founder hiring', 'healthy')
+    ('startups', 'YCombinator Workatastartup', 'https://workatastartup.com', true, 'Early stage founder hiring', 'healthy'),
+    ('hirist', 'Hirist', 'https://www.hirist.tech/jobs', true, 'Public 0-2 year technology job listings', 'healthy')
 ON CONFLICT (id) DO NOTHING;
 
 -- 3. Insert Demo Organizations
